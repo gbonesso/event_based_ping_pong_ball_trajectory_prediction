@@ -44,7 +44,7 @@ defer==1.0.6
 defusedxml==0.7.1
 distro==1.7.0
 distro-info==1.1+ubuntu0.2
-docutils==0.17.1
+docutils==0.23.1
 duplicity==0.8.21
 dv-processing==1.7.9
 ecos==2.0.14
