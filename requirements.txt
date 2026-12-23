@@ -131,7 +131,7 @@ nbformat==5.10.4
 nest-asyncio==1.6.0
 netifaces==0.11.0
 networkx==3.1
-notebook==7.3.2
+notebook==7.6.3
 notebook_shim==0.2.4
 numpy==1.24.3
 oauthlib==3.2.0
