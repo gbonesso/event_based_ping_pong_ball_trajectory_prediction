@@ -55,7 +55,7 @@ fasteners==0.14.1
 fastjsonschema==2.21.1
 filterpy==1.4.5
 flatbuffers==25.1.21
-fonttools==4.55.4
+fonttools==4.60.2
 fqdn==1.5.1
 future==0.18.2
 gast==0.4.0
