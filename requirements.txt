@@ -191,7 +191,7 @@ PyYAML==5.4.1
 pyzmq==26.2.0
 qdldl==0.1.7.post5
 referencing==0.35.1
-requests==2.32.3
+requests==2.33.0
 requests-oauthlib==2.0.0
 rerun-sdk==0.21.0
 rfc3339-validator==0.1.4
