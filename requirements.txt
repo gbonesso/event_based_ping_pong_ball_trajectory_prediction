@@ -170,7 +170,7 @@ pycryptodomex==3.11.0
 pycups==2.0.1
 pydeck==0.9.1
 pyflakes==3.2.0
-Pygments==2.19.1
+Pygments==2.20.0
 PyGObject==3.42.1
 PyJWT==2.3.0
 pymacaroons==0.13.0
